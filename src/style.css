@@ -1,0 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@700&family=Lexend+Deca:wght@400&display=swap");
+@import "tailwindcss";
+
+.bg-gold-500 {
+    background-color: rgb(227, 136, 38);
+}
+
+.text-gold-500 {
+    color: rgb(227, 136, 38);
+}
+
+.gold-glow:active {
+    background-color: rgb(227, 136, 38);
+    color: white;
+}
+
+@theme {
+    --font-lexend-deca: "Lexend Deca", sans-serif;
+    --font-big-shoulders: "Big Shoulders", sans-serif;
+}
